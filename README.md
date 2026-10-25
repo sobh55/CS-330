@@ -1,1 +1,15 @@
-# CS-330
+# CS 330 Computational Graphics and Visualization
+
+## Portfolio Reflection
+
+### How do I approach designing software?
+
+When designing software, I start by reviewing the project requirements and planning how to break the work into smaller, manageable steps. During my CS 330 project, I learned how to take a two-dimensional reference image and recreate it as a three-dimensional scene using C++ and OpenGL. I developed skills in working with geometric shapes, textures, lighting, and object positioning. My design process involved identifying the basic shapes needed to represent each object, arranging them in the scene, and making adjustments until the objects looked realistic. For example, I created a mug using a cylinder and a torus for the handle. I also worked on positioning the books and pencil holder to match my original design. This experience taught me the importance of planning before coding and testing each design change. I can apply these techniques to future projects by breaking complex problems into smaller components.
+
+### How do I approach developing programs?
+
+My approach to developing programs involves writing code in smaller sections, testing frequently, and making improvements based on the results. Throughout this project, I used an iterative development process. I started by creating simple 3D objects and gradually added textures, lighting, and camera movement. One challenge I experienced was getting the textures to display correctly. I also had to make several adjustments to the mug's handle and rim to position them properly. Instead of making several changes at once, I learned to focus on one issue, rebuild the project, and check whether the adjustment worked. As I progressed through the milestones, I became more comfortable troubleshooting errors and understanding how changes to the code affected the scene. This project strengthened my problem-solving skills and showed me how important patience and testing are during software development.
+
+### How can computer science help me in reaching my goals?
+
+Computer science is helping me build the technical knowledge and problem-solving skills I need to pursue a career in software engineering. My work in computational graphics and visualization introduced me to new concepts involving C++, OpenGL, coordinate systems, transformations, lighting, and interactive applications. These skills will benefit me in future computer science courses because they have improved my understanding of how software processes information and produces visual results. Professionally, I hope to transition into a software engineering role in the automotive industry. Working on this project helped me understand how computer graphics can be applied to simulations, vehicle displays, and other interactive technologies. It also strengthened my ability to debug code, follow technical requirements, and improve software through testing. I believe the experience I gained throughout this course will help prepare me for future software development opportunities.
