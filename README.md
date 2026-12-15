@@ -1,5 +1,83 @@
 # CS 330 Computational Graphics and Visualization
 
+## Interactive 3D Workspace Visualization
+
+An interactive 3D graphics application developed using C++ and OpenGL to recreate a desktop workspace through geometric modeling, texture mapping, lighting, and camera navigation.
+
+## Technologies Used
+
+- C++
+- OpenGL
+- GLSL
+- GLFW
+- GLEW
+- GLM
+- Visual Studio 2022
+- Git and GitHub
+
+## Key Features
+
+- Three-dimensional modeling using geometric primitives.
+- Interactive workspace containing a coffee mug, books, pencil holder, lamp, and marble tabletop.
+- Wood and marble texture mapping.
+- Phong lighting with two point light sources.
+- Interactive keyboard and mouse camera navigation.
+- Adjustable camera movement speed.
+- Perspective and orthographic projection modes.
+- Modular scene management and camera input handling.
+
+## Camera Controls
+
+| Control | Action |
+|---|---|
+| W | Move forward |
+| S | Move backward |
+| A | Move left |
+| D | Move right |
+| Q / E | Vertical movement |
+| Mouse | Change viewing direction |
+| Mouse Scroll | Adjust movement speed |
+| P | Perspective projection |
+| O | Orthographic projection |
+
+## Technical Skills Demonstrated
+
+- Object-oriented programming
+- Computational graphics
+- Coordinate systems and transformations
+- Texture mapping and lighting
+- Event-driven programming
+- Modular software architecture
+- Iterative development and debugging
+
+## Project Structure
+
+- SceneManager.cpp: Scene preparation and object rendering.
+- ViewManager.cpp: Camera navigation and input handling.
+- MainCode.cpp: Application initialization and execution.
+- Shaders: Vertex and fragment shader files.
+- Textures: Surface image assets.
+
+## Build Requirements
+
+The project was developed in Visual Studio 2022 using the SNHU course framework. Building from source requires the corresponding course utilities, mesh framework, and OpenGL dependencies.
+
+## Future Improvements
+
+- Improve resource management.
+- Expand interactive scene functionality.
+- Optimize rendering performance.
+- Improve portability and dependency configuration.
+
+## Author
+
+Helal Sobh
+Bachelor of Science in Computer Science
+Southern New Hampshire University
+Expected Graduation: April 2027
+
+---
+
 ## Portfolio Reflection
 
 ### How do I approach designing software?
